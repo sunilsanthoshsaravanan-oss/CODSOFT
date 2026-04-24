@@ -1,0 +1,46 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+    text-align: center;
+}
+
+header {
+    padding: 80px 20px;
+    background: linear-gradient(to right, #0ea5e9, #38bdf8);
+    color: black;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: black;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.features {
+    padding: 40px;
+}
+
+.box {
+    background: #1e293b;
+    margin: 15px;
+    padding: 20px;
+    border-radius: 10px;
+    display: inline-block;
+    width: 200px;
+}
+
+.about {
+    padding: 40px;
+    background: #020617;
+}
+
+footer {
+    padding: 15px;
+    background: black;
+}
